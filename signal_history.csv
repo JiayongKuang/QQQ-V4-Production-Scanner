@@ -1,0 +1,2 @@
+generated_at_utc,date,run_id,model,target,action,crash,recovery,leverage,anchor_date,replayed_days
+2026-11-30T06:29:47.005629+00:00,,20261130T040007Z_histgradientboosting,,CASH,REMAIN CASH,,,,2026-11-27,0
