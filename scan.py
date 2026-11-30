@@ -13,7 +13,7 @@ if not run_id:
 if run_id not in set(registry['run_id'].astype(str)):
     raise RuntimeError(f'MODEL_RUN_ID {run_id!r} not found')
 
-signal, replay=scan_model(run_id)
+signal, meta, replay = scan_model(run_id)
 signal['generated_at_utc']=datetime.now(timezone.utc).isoformat()
 (ROOT/'signal.json').write_text(json.dumps(signal,indent=2),encoding='utf-8')
 
