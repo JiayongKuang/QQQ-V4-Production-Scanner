@@ -1,2 +1,3 @@
 generated_at_utc,date,run_id,model,target,action,crash,recovery,leverage,anchor_date,replayed_days
 2026-11-30T06:29:47.005629+00:00,,20261130T040007Z_histgradientboosting,,CASH,REMAIN CASH,,,,2026-11-27,0
+2026-12-01T02:58:44.915760+00:00,,20261130T040007Z_histgradientboosting,,TQQQ,SWITCH TO TQQQ,0.003175204966856582,0.00012545270891260602,0.7945913417587736,2026-11-27,1
