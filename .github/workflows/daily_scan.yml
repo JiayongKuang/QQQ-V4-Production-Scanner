@@ -2,7 +2,7 @@ name: Daily V4 scan
 on:
   workflow_dispatch:
   schedule:
-    - cron: '30 22 * * 1-5'
+    - cron: '50 5 * * 1-5'
 permissions:
   contents: write
 concurrency:
