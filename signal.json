@@ -4,10 +4,10 @@
   "previous_state": "TQQQ",
   "target": "TQQQ",
   "action": "REMAIN TQQQ",
-  "crash": 0.004152473749646259,
-  "recovery": 0.00012705926474875428,
-  "leverage": 0.8857856827464682,
+  "crash": 0.0054232791523825,
+  "recovery": 0.00012721231435198737,
+  "leverage": 0.8477302010583252,
   "replayed_days": 3,
   "anchor_date": "2026-11-27",
-  "generated_at_utc": "2026-12-02T17:40:14.335666+00:00"
+  "generated_at_utc": "2026-12-03T08:47:50.532788+00:00"
 }
