@@ -1,13 +1,13 @@
 {
   "run_id": "20261130T040007Z_histgradientboosting",
-  "market_date": "2026-12-02",
+  "market_date": "2026-12-03",
   "previous_state": "TQQQ",
   "target": "TQQQ",
   "action": "REMAIN TQQQ",
-  "crash": 0.0054232791523825,
-  "recovery": 0.00012721231435198737,
-  "leverage": 0.8477302010583252,
-  "replayed_days": 3,
+  "crash": 0.003962370269743334,
+  "recovery": 7.778354280081831e-05,
+  "leverage": 0.8104489934731656,
+  "replayed_days": 4,
   "anchor_date": "2026-11-27",
-  "generated_at_utc": "2026-12-03T08:47:50.532788+00:00"
+  "generated_at_utc": "2026-12-04T14:07:02.756206+00:00"
 }
